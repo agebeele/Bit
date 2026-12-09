@@ -1,0 +1,6 @@
+{
+  "name": "Bit",
+  "description": "Control remoto universal por Wi-Fi para controlar televisores en la misma red con diseño moderno en modo oscuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

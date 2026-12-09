@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bit</string>
+    <string name="wifi_connected">Wi-Fi conectado</string>
+    <string name="wifi_disconnected">Sin conexión Wi-Fi</string>
+    <string name="no_tv_selected">Sin televisor</string>
+    <string name="select_tv_hint">Toca para buscar TVs</string>
+    <string name="scan_tvs">Buscar TVs en red</string>
+    <string name="scanning_tvs">Buscando en tu Wi-Fi…</string>
+    <string name="add_manual_ip">Agregar por IP</string>
+    <string name="power_desc">Encender o apagar TV</string>
+    <string name="mute_desc">Silenciar audio</string>
+    <string name="input_desc">Cambiar entrada HDMI o fuente</string>
+    <string name="numpad_desc">Teclado numérico de canales</string>
+    <string name="settings_desc">Ajustes de Bit</string>
+    <string name="devices_desc">Dispositivos en la red</string>
+    <string name="vol_up">Subir volumen</string>
+    <string name="vol_down">Bajar volumen</string>
+    <string name="ch_up">Canal siguiente</string>
+    <string name="ch_down">Canal anterior</string>
+    <string name="nav_up">Arriba</string>
+    <string name="nav_down">Abajo</string>
+    <string name="nav_left">Izquierda</string>
+    <string name="nav_right">Derecha</string>
+    <string name="nav_ok">Aceptar</string>
+    <string name="nav_back">Atrás</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_menu">Menú</string>
+    <string name="media_prev">Retroceder</string>
+    <string name="media_play_pause">Reproducir o pausar</string>
+    <string name="media_next">Avanzar</string>
+</resources>
